@@ -40,7 +40,7 @@
         <p>Esta es una aplicación web básica desplegada en una instancia Ubuntu Server utilizando Nginx.</p>
         
         <h3>Recurso cargado desde Amazon S3:</h3>
-        <img src="" alt="Aquí irá la imagen de S3" class="s3-image" id="imagen-nube">
+        <img src="https://hi-aws-s3.s3.sa-east-1.amazonaws.com/ChatGPT+Image+26+feb+2026%2C+11_36_33.png" alt="Aquí irá la imagen de S3" class="s3-image" id="imagen-nube">
     </div>
 
 </body>

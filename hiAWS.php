@@ -7,27 +7,40 @@
     <style>
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #f0f2f5;
-            color: #333;
+            background: linear-gradient(135deg, #232526 0%, #414345 100%);
+            color: #fff;
             text-align: center;
             padding: 50px;
+            min-height: 100vh;
+            margin: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
         }
         .contenedor {
-            background-color: white;
-            padding: 40px;
-            border-radius: 10px;
-            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            background-color: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 50px;
+            border-radius: 15px;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+            border: 1px solid rgba(255, 255, 255, 0.18);
             max-width: 600px;
-            margin: 0 auto;
+            width: 100%;
         }
-        h1 { color: #0052cc; }
+        h1 { color: #FF9900; }
+        strong { color: #FF9900; }
         .s3-image {
-            margin-top: 20px;
+            margin-top: 30px;
             max-width: 100%;
             height: auto;
-            border-radius: 5px;
-            border: 2px dashed #ccc;
-            padding: 10px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+            border: none;
+            padding: 0;
+            transition: transform 0.3s ease;
+        }
+        .s3-image:hover {
+            transform: scale(1.02);
         }
     </style>
 </head>
